@@ -200,6 +200,14 @@ $about
 The `$about` command posts the version of LynxBot being run and links to the
 main LynxBot repository.
 
-## ADDCOM, DELCOM and EDITCOM**
+## WHEEL
+
+See [Selection Wheel](/Selection-Wheel).
+
+## WHITELIST and PERMIT
+
+See [Moderation](/Moderation).
+
+## ADDCOM, DELCOM and EDITCOM
 
 See [Custom Commands](/Custom-Commands).
