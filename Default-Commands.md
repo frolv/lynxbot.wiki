@@ -6,6 +6,23 @@ In the examples below, all arguments passed to commands are written
 in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 `...` mean "one or more".
 
+## Contents
+
+0. [EHP](#ehp)
+1. [LEVEL](#level)
+2. [GE](#ge)
+3. [CALC](#calc)
+4. [CML](#cml)
+5. [8BALL](#8ball)
+6. [STRAWPOLL](#strawpoll)
+7. [ACTIVE](#active)
+8. [COUNT](#count)
+9. [COMMANDS](#commands)
+10. [ABOUT](#about)
+10. [WHEEL](#wheel)
+10. [WHITELIST AND PERMIT](#whitelist-and-permit)
+10. [ADDCOM, DELCOM and EDITCOM](#addcom-delcom-and-editcom)
+
 ## EHP
 
 #### Syntax:
