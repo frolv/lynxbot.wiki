@@ -6,11 +6,11 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 
 ## Contents
 
-0. [Ehp](#ehp)
+0. [EHP](#ehp)
 1. [Level](#level)
-2. [Ge](#ge)
+2. [GE](#ge)
 3. [Calc](#calc)
-4. [Cml](#cml)
+4. [CML](#cml)
 5. [8ball](#8ball)
 6. [Strawpoll](#strawpoll)
 7. [Active](#active)
