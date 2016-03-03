@@ -108,7 +108,7 @@ Additional responses can be provided in the file
 
 #### Syntax:
 ```
-$(strawpoll sp) [-flags] QUESTION | OPTION 1 | OPTION 2 | ...
+$(strawpoll|sp) [-flags] QUESTION | OPTION 1 | OPTION 2 | ...
 ```
 
 `QUESTION` and all `OPTION`s are separated by pipes `|`. At least two options
