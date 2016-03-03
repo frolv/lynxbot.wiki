@@ -1,5 +1,3 @@
-# Default Commands
-
 LynxBot offers a set of default commands with various purposes.
 
 In the examples below, all arguments passed to commands are written
@@ -8,20 +6,20 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 
 ## Contents
 
-0. [EHP](#ehp)
-1. [LEVEL](#level)
-2. [GE](#ge)
-3. [CALC](#calc)
-4. [CML](#cml)
-5. [8BALL](#8ball)
-6. [STRAWPOLL](#strawpoll)
-7. [ACTIVE](#active)
-8. [COUNT](#count)
-9. [COMMANDS](#commands)
-10. [ABOUT](#about)
-10. [WHEEL](#wheel)
-10. [WHITELIST AND PERMIT](#whitelist-and-permit)
-10. [ADDCOM, DELCOM and EDITCOM](#addcom-delcom-and-editcom)
+0. [Ehp](#ehp)
+1. [Level](#level)
+2. [Ge](#ge)
+3. [Calc](#calc)
+4. [Cml](#cml)
+5. [8ball](#8ball)
+6. [Strawpoll](#strawpoll)
+7. [Active](#active)
+8. [Count](#count)
+9. [Commands](#commands)
+10. [About](#about)
+10. [Wheel](#wheel)
+10. [Whitelist and Permit](#whitelist-and-permit)
+10. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
 
 ## EHP
 
