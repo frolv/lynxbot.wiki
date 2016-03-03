@@ -1,1 +1,205 @@
-Lynxbot
+# Default Commands
+
+LynxBot offers a set of default commands with various purposes.
+
+In the examples below, all arguments passed to commands are written
+in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
+`...` mean "one or more".
+
+## EHP
+
+#### Syntax:
+```
+$ehp [NAME]
+```
+
+`NAME` represents the in-game name of an Old School Runescape player. If it
+is specified, the `$ehp` command will look up that player on Crystal Math
+Labs and print their total EHP, EHP rank and EHP gained in the last week.
+
+If `NAME` is not specified, the command will simply print a short explanation
+of EHP, with a link to the Crystal Math Labs supplies calc page.
+
+## LEVEL
+
+#### Syntax:
+```
+$(level|lvl) SKILL NAME
+```
+
+`SKILL` represents one of the 24 skills in Old School Runescape, including
+total level. Shorthand forms for skills can be used (e.g. runecrafting ->
+rc).
+
+`NAME` is the in-game name of an Old School Runescape player.
+
+The `$lvl` command looks up the specified player on the Old School Runescape
+hiscores and prints their level, rank and experience in the given skill.
+
+## GE
+
+#### Syntax:
+```
+$ge ITEM
+```
+
+`ITEM` represents the name of a tradeable item in Old School Runescape. If
+the item name contains multiple words, either underscores or spaces can be
+used as separators. For some of the more common items, shorthand names can be
+used (e.g. Saradomin godsword -> sgs). All possible items are specified
+within [itemids.json](/itemids.json).
+
+The `$ge` command looks up the specified item on the OSBuddy exchange and
+prints its current price.
+
+## CALC
+
+#### Syntax:
+```
+$calc EXPRESSION
+```
+
+`EXPRESSION` is a mathematical expression containing a combination of
+numbers, parentheses and the operators + - * /.
+
+The `$calc` command evaluates the given expression and prints the result.
+
+## CML
+
+#### Syntax:
+```
+$cml
+```
+
+The `$cml` command links to the [Crystal Math Labs](http://crystalmathlabs.com)
+homepage.
+
+## 8BALL
+
+#### Syntax:
+```
+$8ball QUESTION
+```
+
+`QUESTION` is a sentence ending with a question mark (?).
+
+The `8ball` command responds to the question with one of the typical Magic 8
+Ball responses.
+
+Additional responses can be provided in the file
+[extra8ballresponses.txt](/extra8ballresponses.txt), one per line.
+
+## STRAWPOLL
+
+#### Syntax:
+```
+$(strawpoll sp) [-flags] QUESTION | OPTION 1 | OPTION 2 | ...
+```
+
+`QUESTION` and all `OPTION`s are separated by pipes `|`. At least two options
+must be provided.
+
+There are three different flags that can be set:
+* `b` - binary
+
+  This creates a poll with yes and no as options.  If this flag is
+  specified, no options can be given in the command call.
+
+* `c` - captcha
+
+  This flag creates a poll which requires the user to solve a CAPTCHA in
+  order to vote.
+
+* `m` - multi
+
+  This flag allows voters to select multiple poll options.
+
+The `$strawpoll` command creates a poll on [strawpoll](http://strawpoll.me)
+with the given question and options and posts a link to the poll in the chat.
+If no flags are specified, the poll defaults to a single choice per voter and
+no captcha.
+
+Examples:
+
+0. No flags
+  ```
+  $strawpoll What should I eat for dinner? | Saltine crackers | Bread | Lasagna
+  ```
+
+  This creates a poll with the question "What should I eat for dinner?" and
+  the options "Saltine crackers", "Bread" and "Lasagna".
+  [See here](http://strawpoll.me/6572349).
+
+1. Binary flag
+  ```
+  $strawpoll -b Should I do a 100m stake?
+  ```
+
+  This creates a poll with the question "Should I do a 100m stake?" and the
+  options "yes" and "no".  Notice how no answers are specified in the call.
+  [See here](http://strawpoll.me/6572366).
+
+2. Multiple flags
+
+  The following two calls are identical:
+  ```
+  $strawpoll -m -c Pick as many as you like | a | b | c | d
+  $strawpoll -mc Pick as many as you like | a | b | c | d
+  ```
+
+  If multiple flags are provided they can either be separate or grouped.
+  Both above calls will create a poll with the question "Pick as many as you
+  like", and options "a", "b", "c" and "d".  In this poll, voters can select
+  multiple options (`m` flag) and must solve a captcha to vote (`c` flag).
+  [See here](http://strawpoll.me/6572393).
+
+## ACTIVE
+
+#### Syntax:
+```
+$active
+```
+
+The `$active` command posts the most recent poll created by the `$strawpoll`
+command in the chat.
+
+## COUNT
+
+#### Syntax:
+```
+$count (start|stop|display)
+```
+
+The `$count` command is used to count chat messages. This is essentially a poll,
+but one in which viewers can define their own options.
+
+`$count start` begins a session of message counting. While the count is
+running, any messages posted in the chat that begin with a plus `+` are
+counted by the bot, with a maximum of one message per user.
+
+`$count stop` ends the current count.
+
+`$count display` displays the top 10 results from the previous count and the
+number of votes for each, in descending order.
+
+## COMMANDS
+
+#### Syntax:
+```
+$commands
+```
+The `$commands` command links to this page.
+
+## ABOUT
+
+#### Syntax:
+```
+$about
+```
+
+The `$about` command posts the version of LynxBot being run and links to the
+main LynxBot repository.
+
+## ADDCOM, DELCOM and EDITCOM**
+
+See [Custom Commands](/Custom-Commands).
