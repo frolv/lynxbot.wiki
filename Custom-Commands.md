@@ -109,6 +109,8 @@ Examples:
   $delcom hi
   ```
 
+  This deletes the command `hi`.
+
 ## MANUAL EDITING
 
 All custom commands are stored in the file
