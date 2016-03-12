@@ -1,7 +1,7 @@
 LynxBot supports user-defined commands which print a string of text when used.
 Custom commands are stored in the file [customcmds.json](https://github.com/frolv/lynxbot/blob/master/json/customcmds.json), 
 and can be edited there.
-However, it is preferrable to add and modify custom commands through the
+However, it is preferable to add and modify custom commands through the
 built in `$addcom`, `$editcom` and `$delcom` commands.
 
 ## Contents
