@@ -218,11 +218,11 @@ main LynxBot repository.
 
 ## WHEEL
 
-See [Selection Wheel](/Selection-Wheel).
+See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
 
 ## WHITELIST and PERMIT
 
-See [Moderation](/Moderation).
+See [Moderation](https://github.com/frolv/lynxbot/wiki/Moderation).
 
 ## ADDCOM, DELCOM and EDITCOM
 
