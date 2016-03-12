@@ -230,4 +230,4 @@ See [Custom Commands](https://github.com/frolv/lynxbot/wiki/Custom-Commands).
 
 ## ADDREC, DELREC and LISTREC
 
-See [Recurring Commands](https://github.com/frolv/lynxbot/wiki/Recurring-Commands).
+See [Recurring Messages](https://github.com/frolv/lynxbot/wiki/Recurring-Messages).
