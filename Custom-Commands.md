@@ -31,7 +31,7 @@ any existing custom command.
 
 `RESPONSE` is the string to print when the command is used.
 
-If the `-c` flag is provided, `COOLDOWN` is a non-negative number specifiying
+If the `-c` option is provided, `COOLDOWN` is a non-negative number specifiying
 the cooldown of the command, in seconds.
 
 If a cooldown is not provided it defaults to 15 seconds.
