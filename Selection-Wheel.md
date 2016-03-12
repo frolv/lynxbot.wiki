@@ -15,10 +15,27 @@ The Selection Wheel is used by typing the command specified in the `wheelcmd`
 field of [wheel.json](/frolv/lynxbot/blob/master/json/wheel.json).
 In this example, it would be activated through the command `$swheel`.
 
-Typing the command by itself prints a basic usage message composed of the
+Typing the command by itself prints a simple usage message composed of the
 fields `wheelname`, `wheeldesc` and `wheelusage`. In this case it would be
-`Selection Wheel: Selects items at random from various categories. Use "$swheel"
-followed by the name of a category, or "$swheel check"`.
+```
+Selection Wheel: Selects items at random from various categories. Use "$swheel"
+followed by the name of a category, or "$swheel check"
+```
+
+The `check` option displays the item the user is currently assigned.
+If they have not yet been assigned anything, or the time limit on their
+assignment has passed, it will tell them they have no current assignment.
+
+Typing the wheel command followed by the name of a category in the `categories`
+object will select an item from that category and store it under the user's
+name.
+For example, given the default 
+[wheel.json](/frolv/lynxbot/blob/master/json/wheel.json), if the user were to
+type `$swheel number`, they would be assigned either `1`, `2` or `3`. A user
+cannot choose from multiple categories at the same time.
+
+The time period a user must wait before making another selection is specified
+in the `wheelcooldown` field of the file.
 
 ## Setup
 
@@ -56,3 +73,6 @@ After these parameters is an object named `categories` which contains all the
 categories available to choose from.
 
 Each category is an array of strings, each representing an item. 
+
+There is no limit on the number of categories that can be added, or the number
+of items in each category.
