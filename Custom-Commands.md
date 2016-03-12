@@ -1,7 +1,8 @@
 LynxBot supports user-defined commands which print a string of text when used.
 Custom commands are stored in the file [customcmds.json](https://github.com/frolv/lynxbot/blob/master/json/customcmds.json), 
-and can be edited there. However it is preferrable to add and modify custom
-commands through the `$addcom`, `$editcom` and `$delcom` commands.
+and can be edited there.
+However, it is preferrable to add and modify custom commands through the
+built in `$addcom`, `$editcom` and `$delcom` commands.
 
 ## Contents
 
@@ -65,7 +66,7 @@ name of an existing custom command. At least one of `COOLDOWN` or `RESPONSE`
 must be provided.
 
 Examples:
-For the examples below, assume a custom command `$hi` exists with a 15s
+For the examples below, assume a custom command `hi` exists with a 15s
 cooldown.
 
 0. Editing response only
@@ -73,14 +74,14 @@ cooldown.
   $editcom hi hey wassup hello
   ```
 
-  This changes the reponse of the command `$hi` to `hey wassup hello`.
+  This changes the reponse of the command `hi` to `hey wassup hello`.
 
-1. Editing cooldow only
+1. Editing cooldown only
   ```
   $editcom -c 60 hi
   ```
 
-  This changes the cooldown of `$hi` to 60 seconds.
+  This changes the cooldown of `hi` to 60 seconds.
 
 2. Editing both response and cooldown
   ```
@@ -108,10 +109,10 @@ All custom commands are stored in the file
 The format of a command object is as follows:
 ``` json
 {
-	"cmd" : "COMMAND",
-	"cooldown" : COOLDOWN,
-	"response" : "RESPONSE"
+	"cmd" : "command",
+	"cooldown" : 30,
+	"response" : "response"
 }
 ```
 
-`COMMAND` and `RESPONSE` are strings, and `COOLDOWN` is a number.
+`command` and `response` are strings, and `cooldown` is a number.
