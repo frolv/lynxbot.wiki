@@ -40,7 +40,7 @@ Examples:
   ```
 
   This creates a new custom command called `hi` with the response
-  `Hello, World` and the default 15 second cooldown. It can be activated by
+  `Hello, world!` and the default 15 second cooldown. It can be activated by
   typing `$hi` in the chat. Note that the dollar sign is implicitly added.
 
 1. With cooldown
@@ -66,6 +66,7 @@ name of an existing custom command. At least one of `COOLDOWN` or `RESPONSE`
 must be provided.
 
 Examples:
+
 For the examples below, assume a custom command `hi` exists with a 15s
 cooldown.
 
@@ -99,7 +100,14 @@ $delcom COMMAND
 
 `$delcom` deletes a previously added custom command.
 
-`COMMAND` is the name of the command, without the leading dollar sign.
+`COMMAND` is the name of the command without the leading dollar sign.
+
+Examples:
+
+0. Standard use, assuming command `hi` exists
+  ```
+  $delcom hi
+  ```
 
 ## MANUAL EDITING
 
