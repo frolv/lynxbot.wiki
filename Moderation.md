@@ -57,7 +57,7 @@ $whitelist SITE
 
 #### Permit
 
-A user can be given permission to post a single URL through the `permit`
+A user can be given permission to post a single URL through the `$permit`
 command.
 
 Syntax:
