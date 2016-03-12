@@ -30,7 +30,7 @@ any existing custom command.
 If the `-c` flag is provided, `COOLDOWN` is a non-negative number specifiying
 the cooldown of the command, in seconds.
 
-If a cooldown is not provided, it defaults to 15 seconds.
+If a cooldown is not provided it defaults to 15 seconds.
 
 Examples:
 
