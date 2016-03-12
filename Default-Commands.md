@@ -17,9 +17,10 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 8. [Count](#count)
 9. [Commands](#commands)
 10. [About](#about)
-10. [Wheel](#wheel)
-10. [Whitelist and Permit](#whitelist-and-permit)
-10. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
+11. [Wheel](#wheel)
+12. [Whitelist and Permit](#whitelist-and-permit)
+13. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
+14. [Addrec, Delrec and Listrec](#addrec-delrec-and-listrec)
 
 ## EHP
 
@@ -225,4 +226,8 @@ See [Moderation](/Moderation).
 
 ## ADDCOM, DELCOM and EDITCOM
 
-See [Custom Commands](/Custom-Commands).
+See [Custom Commands](https://github.com/frolv/lynxbot/wiki/Custom-Commands).
+
+## ADDREC, DELREC and LISTREC
+
+See [Recurring Commands](https://github.com/frolv/lynxbot/wiki/Recurring-Commands).
