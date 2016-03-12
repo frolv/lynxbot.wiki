@@ -108,7 +108,7 @@ Additional responses can be provided in the file
 
 #### Syntax:
 ```
-$(strawpoll|sp) [-flags] QUESTION | OPTION 1 | OPTION 2 | ...
+$(strawpoll|sp) [-bcm] QUESTION | OPTION 1 | OPTION 2 | ...
 ```
 
 `QUESTION` and all `OPTION`s are separated by pipes `|`. At least two options
@@ -117,7 +117,7 @@ must be provided.
 There are three different flags that can be set:
 * `b` - binary
 
-  This creates a poll with yes and no as options.  If this flag is
+  This creates a poll with 'yes' and 'no' as options.  If this flag is
   specified, no options can be given in the command call.
 
 * `c` - captcha
