@@ -6,23 +6,30 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 
 ## Contents
 
-0. [EHP](#ehp)
-1. [Level](#level)
-2. [GE](#ge)
-3. [Calc](#calc)
-4. [CML](#cml)
-5. [8ball](#8ball)
-6. [Strawpoll](#strawpoll)
-7. [Active](#active)
-8. [Count](#count)
-9. [Commands](#commands)
-10. [About](#about)
-11. [Wheel](#wheel)
-12. [Whitelist and Permit](#whitelist-and-permit)
-13. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
-14. [Addrec, Delrec and Listrec](#addrec-delrec-and-listrec)
+0. [Regular Commands](#regular-commands)
+  0. [EHP](#ehp)
+  1. [Level](#level)
+  2. [GE](#ge)
+  3. [Calc](#calc)
+  4. [CML](#cml)
+  5. [8ball](#8ball)
+  6. [Uptime](#uptime)
+  7. [Active](#active)
+  8. [Commands](#commands)
+  9. [About](#about)
+  10. [Wheel](#wheel)
+1. [Moderator Commands](#moderator-commands)
+  0. [Strawpoll](#strawpoll)
+  1. [Count](#count)
+  2. [Whitelist and Permit](#whitelist-and-permit)
+  3. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
+  4. [Addrec, Delrec and Listrec](#addrec-delrec-and-listrec)
 
-## EHP
+## Regular Commands
+
+These commands can be used by anyone.
+
+### EHP
 
 #### Syntax:
 ```
@@ -36,7 +43,7 @@ Labs and print their total EHP, EHP rank and EHP gained in the last week.
 If `NAME` is not specified, the command will simply print a short explanation
 of EHP, with a link to the Crystal Math Labs supplies calc page.
 
-## LEVEL
+### LEVEL
 
 #### Syntax:
 ```
@@ -52,7 +59,7 @@ rc).
 The `$lvl` command looks up the specified player on the Old School Runescape
 hiscores and prints their level, rank and experience in the given skill.
 
-## GE
+### GE
 
 #### Syntax:
 ```
@@ -63,12 +70,12 @@ $ge ITEM
 the item name contains multiple words, either underscores or spaces can be
 used as separators. For some of the more common items, shorthand names can be
 used (e.g. Saradomin godsword -> sgs). All possible items are specified
-within [itemids.json](/itemids.json).
+within [itemids.json](/frolv/lynxbot/blob/master/json/itemids.json).
 
 The `$ge` command looks up the specified item on the OSBuddy exchange and
 prints its current price.
 
-## CALC
+### CALC
 
 #### Syntax:
 ```
@@ -80,7 +87,7 @@ numbers, parentheses and the operators + - * /.
 
 The `$calc` command evaluates the given expression and prints the result.
 
-## CML
+### CML
 
 #### Syntax:
 ```
@@ -90,7 +97,7 @@ $cml
 The `$cml` command links to the [Crystal Math Labs](http://crystalmathlabs.com)
 homepage.
 
-## 8BALL
+### 8BALL
 
 #### Syntax:
 ```
@@ -99,13 +106,57 @@ $8ball QUESTION
 
 `QUESTION` is a sentence ending with a question mark (?).
 
-The `8ball` command responds to the question with one of the typical Magic 8
+The `$8ball` command responds to the question with one of the typical Magic 8
 Ball responses.
 
 Additional responses can be provided in the file
 [extra8ballresponses.txt](/extra8ballresponses.txt), one per line.
 
-## STRAWPOLL
+### UPTIME
+
+#### Syntax:
+```
+$uptime
+```
+The `uptime` command posts how long the stream has been live.
+
+### ACTIVE
+
+#### Syntax:
+```
+$active
+```
+
+The `$active` command posts the most recent poll created by the `$strawpoll`
+command in the chat.
+
+### COMMANDS
+
+#### Syntax:
+```
+$commands
+```
+The `$commands` command links to this page.
+
+### ABOUT
+
+#### Syntax:
+```
+$about
+```
+
+The `$about` command posts the version of LynxBot being run and links to the
+main LynxBot repository.
+
+### WHEEL
+
+See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
+
+## Moderator Commands
+
+These commands can only be used by chat moderators.
+
+### STRAWPOLL
 
 #### Syntax:
 ```
@@ -169,17 +220,8 @@ Examples:
   multiple options (`m` flag) and must solve a captcha to vote (`c` flag).
   [See here](http://strawpoll.me/6572393).
 
-## ACTIVE
 
-#### Syntax:
-```
-$active
-```
-
-The `$active` command posts the most recent poll created by the `$strawpoll`
-command in the chat.
-
-## COUNT
+### COUNT
 
 #### Syntax:
 ```
@@ -198,36 +240,14 @@ counted by the bot, with a maximum of one message per user.
 `$count display` displays the top 10 results from the previous count and the
 number of votes for each, in descending order.
 
-## COMMANDS
-
-#### Syntax:
-```
-$commands
-```
-The `$commands` command links to this page.
-
-## ABOUT
-
-#### Syntax:
-```
-$about
-```
-
-The `$about` command posts the version of LynxBot being run and links to the
-main LynxBot repository.
-
-## WHEEL
-
-See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
-
-## WHITELIST and PERMIT
+### WHITELIST and PERMIT
 
 See [Moderation](https://github.com/frolv/lynxbot/wiki/Moderation).
 
-## ADDCOM, DELCOM and EDITCOM
+### ADDCOM, DELCOM and EDITCOM
 
 See [Custom Commands](https://github.com/frolv/lynxbot/wiki/Custom-Commands).
 
-## ADDREC, DELREC and LISTREC
+### ADDREC, DELREC and LISTREC
 
 See [Recurring Messages](https://github.com/frolv/lynxbot/wiki/Recurring-Messages).

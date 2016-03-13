@@ -32,7 +32,7 @@ the user is permanently banned from the channel.
 
 3. Capital letters
 
-  Messages longer than 12 characters cannot contain mostly capital letters.
+  Messages longer than 24 characters cannot contain mostly capital letters.
 
 4. URLs in chat
 
