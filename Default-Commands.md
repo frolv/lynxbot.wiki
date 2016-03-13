@@ -70,7 +70,7 @@ $ge ITEM
 the item name contains multiple words, either underscores or spaces can be
 used as separators. For some of the more common items, shorthand names can be
 used (e.g. Saradomin godsword -> sgs). All possible items are specified
-within [itemids.json](/itemids.json).
+within [itemids.json](/frolv/lynxbot/blob/master/json/itemids.json).
 
 The `$ge` command looks up the specified item on the OSBuddy exchange and
 prints its current price.
