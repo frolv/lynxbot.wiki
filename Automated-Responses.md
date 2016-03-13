@@ -44,7 +44,7 @@ There are four fields, all of which are required.
   The regex in the above example matches the word `how` followed by an optional
   space and one of the words `much`, `many` or `often`.
 
-  Note that backslashes in the regex must be escaped (i.e. use `\\` instead of
+  Backslashes in the regex must be escaped (i.e. use `\\` instead of
   `\`).
 
 2. `response`
