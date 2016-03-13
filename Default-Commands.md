@@ -27,6 +27,8 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
 
 ## Regular Commands
 
+These commands can be used by anyone.
+
 ### EHP
 
 #### Syntax:
@@ -151,6 +153,8 @@ main LynxBot repository.
 See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
 
 ## Moderator Commands
+
+These commands can only be used by chat moderators.
 
 ### STRAWPOLL
 
