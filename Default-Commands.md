@@ -24,7 +24,7 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
   1. [Count](#count)
   2. [Whitelist and Permit](#whitelist-and-permit)
   3. [Addcom, Delcom and Editcom](#addcom-delcom-and-editcom)
-  4. [Addrec, Delrec and Listrec](#addrec-delrec-and-listrec)
+  4. [Addrec, Delrec, Listrec and Setrec](#addrec-delrec-listrec-and-setrec)
 
 ## Regular Commands
 
@@ -299,6 +299,6 @@ See [Moderation](https://github.com/frolv/lynxbot/wiki/Moderation).
 
 See [Custom Commands](https://github.com/frolv/lynxbot/wiki/Custom-Commands).
 
-### ADDREC, DELREC and LISTREC
+### ADDREC, DELREC, LISTREC and SETREC
 
 See [Recurring Messages](https://github.com/frolv/lynxbot/wiki/Recurring-Messages).

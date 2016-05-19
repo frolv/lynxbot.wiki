@@ -7,6 +7,7 @@ the `$addrec` and `$delrec` commands.
 0. [Addrec](#addrec)
 1. [Listrec](#listrec)
 2. [Delrec](#delrec)
+3. [Setrec](#setrec)
 3. [Manual Editing](#manual-editing)
 
 ## ADDREC
@@ -66,6 +67,32 @@ Examples:
   ```
 
   This deletes recurring message #3.
+
+## SETREC
+
+#### Syntax:
+```
+$setrec on|off
+```
+
+The `$setrec` command activates and deactivates the broadcasting of recurring
+messages.
+
+Examples:
+
+0. Turn messages on
+  ```
+  $setrec on
+  ```
+
+  This enables recurring messages.
+
+1. Turn messages off
+  ```
+  $setrec off
+  ```
+
+  This disables recurring messages.
 
 ## MANUAL EDITING
 
