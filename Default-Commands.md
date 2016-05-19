@@ -91,11 +91,32 @@ The `$calc` command evaluates the given expression and prints the result.
 
 #### Syntax:
 ```
-$cml
+$cml [-nu] [RSN]
 ```
 
-The `$cml` command links to the [Crystal Math Labs](http://crystalmathlabs.com)
-homepage.
+The `$cml` command is used to interact with players'
+[Crystal Math Labs](http://crystalmathlabs.com) trackers.
+
+There are two options that can be used:
+* `-n` - nick
+
+  Search by using a nick rather than an RSN.
+  When this is set, the argument `RSN` is interpreted as a Twitch username
+  and its corresponding RSN is used, if one has been set.
+
+* `-u` - update
+
+  Update the player's CML tracker.
+  When this option is set, the CML tracker of the player whose RSN is provided,
+  either directly or through Twitch username via the `-n` option, is updated.
+  
+  The argument `RSN` must be provided if the `-u` option is used.
+
+When used without any arguments, the `$cml` command links the the CML homepage.
+
+If `RSN` is given, the `$cml` command links to that player's CML page.
+
+If the `-u` option is set, the player's CML page is updated instead.
 
 ### 8BALL
 
@@ -167,17 +188,17 @@ $(strawpoll|sp) [-bcm] QUESTION | OPTION 1 | OPTION 2 | ...
 must be provided.
 
 There are three different flags that can be set:
-* `b` - binary
+* `-b` - binary
 
   This creates a poll with 'yes' and 'no' as options.  If this flag is
   specified, no options can be given in the command call.
 
-* `c` - captcha
+* `-c` - captcha
 
   This flag creates a poll which requires the user to solve a CAPTCHA in
   order to vote.
 
-* `m` - multi
+* `-m` - multi
 
   This flag allows voters to select multiple poll options.
 
