@@ -199,7 +199,7 @@ main LynxBot repository.
 
 See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
 
-### WHEEL
+### RSN
 
 See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management).
 
