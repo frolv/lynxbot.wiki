@@ -14,11 +14,14 @@ This page explains how to set up LynxBot to run on your machine.
 0. Linux-based binary releases will not be provided. Instead, you must compile
   LynxBot from source.
 
+  LynxBot depends on libcurl. This should already be installed as part of your
+  distribution.
+
 1. Download the latest LynxBot source from the
   [Releases](https://github.com/frolv/releases) page or via
   `git clone https://github.com/frolv/lynxbot.git`.
 
-2. `cd` into the lynxbot directory and run `make` followed by `install.sh`.
+2. `cd` into the lynxbot directory and run `make` followed by `./install.sh`.
 
 3. `lynxbot` will be installed to `~/bin/` and all configuration files will be
   placed in `~/.lynxbot/`.
