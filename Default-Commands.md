@@ -18,6 +18,7 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
   8. [Commands](#commands)
   9. [About](#about)
   10. [Wheel](#wheel)
+  11. [RSN](#rsn)
 1. [Moderator Commands](#moderator-commands)
   0. [Strawpoll](#strawpoll)
   1. [Count](#count)
@@ -33,8 +34,20 @@ These commands can be used by anyone.
 
 #### Syntax:
 ```
-$ehp [NAME]
+$ehp [-n] [NAME]
 ```
+
+The `$ehp` command is used to check players' EHP.
+
+Options:
+* `-n` - nick
+
+  Search by using a nick rather than a RSN.
+  When this is set, the argument `NAME` is interpreted as a Twitch username
+  and its corresponding RSN is used, if one has been set.
+
+  See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
+  for more details.
 
 `NAME` represents the in-game name of an Old School Runescape player. If it
 is specified, the `$ehp` command will look up that player on Crystal Math
@@ -47,17 +60,27 @@ of EHP, with a link to the Crystal Math Labs supplies calc page.
 
 #### Syntax:
 ```
-$(level|lvl) SKILL NAME
+$(level|lvl) [-n] SKILL NAME
 ```
+
+The `$level` command looks up a player on the Old School Runescape
+hiscores and prints their level, rank and experience in the given skill.
+
+Options:
+* `-n` - nick
+
+  Search by using a nick rather than a RSN.
+  When this is set, the argument `NAME` is interpreted as a Twitch username
+  and its corresponding RSN is used, if one has been set.
+
+  See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
+  for more details.
 
 `SKILL` represents one of the 24 skills in Old School Runescape, including
 total level. Shorthand forms for skills can be used (e.g. runecrafting ->
 rc).
 
 `NAME` is the in-game name of an Old School Runescape player.
-
-The `$lvl` command looks up the specified player on the Old School Runescape
-hiscores and prints their level, rank and experience in the given skill.
 
 ### GE
 
@@ -100,9 +123,12 @@ The `$cml` command is used to interact with players'
 There are two options that can be used:
 * `-n` - nick
 
-  Search by using a nick rather than an RSN.
+  Search by using a nick rather than a RSN.
   When this is set, the argument `RSN` is interpreted as a Twitch username
   and its corresponding RSN is used, if one has been set.
+
+  See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
+  for more details.
 
 * `-u` - update
 
@@ -116,7 +142,7 @@ When used without any arguments, the `$cml` command links the the CML homepage.
 
 If `RSN` is given, the `$cml` command links to that player's CML page.
 
-If the `-u` option is set, the player's CML page is updated instead.
+If the `-u` option is set, the player's CML tracker is updated instead.
 
 ### 8BALL
 
@@ -172,6 +198,10 @@ main LynxBot repository.
 ### WHEEL
 
 See [Selection Wheel](https://github.com/frolv/lynxbot/wiki/Selection-Wheel).
+
+### WHEEL
+
+See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management).
 
 ## Moderator Commands
 
