@@ -18,3 +18,4 @@ and more.
 7. [Selection Wheel](/frolv/lynxbot/wiki/Selection-Wheel)
 8. [Giveaways](/frolv/lynxbot/wiki/Giveaways)
 9. [Sub Message](/frolv/lynxbot/wiki/Sub-Message)
+10. [Tweet Reader](/frolv/lynxbot/wiki/Tweet-Reader)
