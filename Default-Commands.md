@@ -281,7 +281,7 @@ no captcha.
 `QUESTION` and all `OPTION`s are separated by pipes `|`. At least two options
 must be provided.
 
-#### Options:
+#### Options
 
 * `-b` - binary
 
