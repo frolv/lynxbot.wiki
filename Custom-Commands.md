@@ -17,10 +17,12 @@ below.
 
 ## ADDCOM
 
-#### Syntax:
+#### Syntax
 ```
 $addcom [-c COOLDOWN] COMMAND RESPONSE
 ```
+
+#### Description
 
 The `$addcom` command is used to add a new custom command.
 
@@ -31,12 +33,16 @@ any existing custom command.
 
 `RESPONSE` is the string to print when the command is used.
 
-If the `-c` option is provided, `COOLDOWN` is a non-negative number specifiying
-the cooldown of the command, in seconds.
+The cooldown of the command will be 15 seconds by default.
+A different cooldown can be provided through the `-c` option.
 
-If a cooldown is not provided it defaults to 15 seconds.
+#### Options
 
-Examples:
+* `-c COOLDOWN` - cooldown
+
+  Set the cooldown of the command to `COOLDOWN` seconds.
+
+#### Examples
 
 0. No cooldown specified
   ```
@@ -57,10 +63,12 @@ Examples:
 
 ## EDITCOM
 
-#### Syntax:
+#### Syntax
 ```
 $editcom [-c COOLDOWN] COMMAND [RESPONSE]
 ```
+
+#### Description
 
 The `$editcom` command edits an existing custom command.
 Either the response or the cooldown, or both, can be edited.
@@ -69,7 +77,13 @@ All variables are the same as in `$addcom`, except that `COMMAND` must be the
 name of an existing custom command. At least one of `COOLDOWN` or `RESPONSE`
 must be provided.
 
-Examples:
+#### Options
+
+* `-c COOLDOWN` - cooldown
+
+  Change the cooldown of the command to `COOLDOWN` seconds.
+
+#### Examples
 
 For the examples below, assume a custom command `hi` exists with a 15s
 cooldown.
@@ -97,16 +111,18 @@ cooldown.
 
 ## DELCOM
 
-#### Syntax:
+#### Syntax
 ```
 $delcom COMMAND
 ```
+
+#### Description
 
 `$delcom` deletes a previously added custom command.
 
 `COMMAND` is the name of the command without the leading dollar sign.
 
-Examples:
+#### Examples
 
 0. Standard use, assuming command `hi` exists
   ```

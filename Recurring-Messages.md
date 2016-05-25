@@ -29,7 +29,7 @@ A different cooldown can be provided through the `-c` option.
 
 * `-c COOLDOWN` - cooldown
 
-  Set the cooldown of the recurring message to `COOLDOWN`.
+  Set the cooldown of the recurring message to `COOLDOWN` minutes.
   The cooldown must be a multiple of 5 minutes and no longer than 60 minutes.
 
 #### Examples
