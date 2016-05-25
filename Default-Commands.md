@@ -267,7 +267,7 @@ These commands can only be used by chat moderators.
 
 #### Syntax
 ```
-$(strawpoll|sp) [-bcm] QUESTION | OPTION 1 | OPTION 2 | ...
+$(strawpoll|sp) [-bcm] QUESTION | OPTION1 | OPTION2 | ...
 ```
 
 #### Description
