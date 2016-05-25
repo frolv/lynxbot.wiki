@@ -69,11 +69,24 @@ items to be given away, one per line.
 ```
 $setgiv [-ft] [-n AMOUNT] on|off|check
 ```
+#### Description
 
 The `$setgiv` command is used to modify the giveaway settings while the bot is
 running.
 
-Options:
+By default, setgiv will modify the master giveaway setting.
+Through the `-f` and `-t` flags, you can use it to modify the status of follower
+and timed giveaways, respectively. Combining these flags, with the `-n` option
+allows you to set the limit at which a giveaway occurs (e.g. 5 followers,
+20 mins).
+
+The three settings are:
+
+* `on` - enable the giveaway
+* `off` - disable the giveaway
+* `check` - print giveaway status
+
+#### Options
 
 * `-f` - followers
 
@@ -88,19 +101,7 @@ Options:
   Change a giveaway limit to the value of `AMOUNT`.
   Can only be used alongside `-f` or `-t` option.
 
-By default, setgiv will modify the master giveaway setting.
-Through the `-f` and `-t` flags, you can use it to modify the status of follower
-and timed giveaways, respectively. Combining these flags, with the `-n` option
-allows you to set the limit at which a giveaway occurs (e.g. 5 followers,
-20 mins).
-
-The three settings are:
-
-* `on` - enable the giveaway
-* `off` - disable the giveaway
-* `check` - print giveaway status
-
-Examples:
+#### Examples
 
 0. Turn giveaways on
   ```
