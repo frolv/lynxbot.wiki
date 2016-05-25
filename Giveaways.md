@@ -76,8 +76,8 @@ running.
 
 By default, setgiv will modify the master giveaway setting.
 Through the `-f` and `-t` flags, you can use it to modify the status of follower
-and timed giveaways, respectively. Combining these flags, with the `-n` option
-allows you to set the limit at which a giveaway occurs (e.g. 5 followers,
+and timed giveaways, respectively. Combining either of these flags with the `-n`
+option allows you to set the limit at which a giveaway occurs (e.g. 5 followers,
 20 mins).
 
 The three settings are:
