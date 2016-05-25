@@ -19,19 +19,18 @@ $addrec [-c COOLDOWN] MESSAGE
 
 #### Description
 
-The `$addrec` command adds a new recurring message.
+The `$addrec` command adds a new recurring message, specified by the argument
+`MESSAGE`.
 
-If the `-c` option is provided, `COOLDOWN` is a number representing the
-interval at which the message will be posted, in minutes. It must be a multiple
-of five minutes and cannot exceed 60 minutes.
-
-If no cooldown is provided it defaults to five minutes.
+The message will be posted at a 5 minute interval by default.
+A different cooldown can be provided through the `-c` option.
 
 #### Options
 
 * `-c COOLDOWN` - cooldown
 
   Set the cooldown of the recurring message to `COOLDOWN`.
+  The cooldown must be a multiple of 5 minutes and no longer than 60 minutes.
 
 #### Examples
 
