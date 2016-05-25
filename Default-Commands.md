@@ -32,22 +32,14 @@ These commands can be used by anyone.
 
 ### EHP
 
-#### Syntax:
+#### Syntax
 ```
 $ehp [-n] [NAME]
 ```
 
+#### Description
+
 The `$ehp` command is used to check players' EHP.
-
-Options:
-* `-n` - nick
-
-  Search by using a nick rather than a RSN.
-  When this is set, the argument `NAME` is interpreted as a Twitch username
-  and its corresponding RSN is used, if one has been set.
-
-  See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
-  for more details.
 
 `NAME` represents the in-game name of an Old School Runescape player. If it
 is specified, the `$ehp` command will look up that player on Crystal Math
@@ -56,17 +48,8 @@ Labs and print their total EHP, EHP rank and EHP gained in the last week.
 If `NAME` is not specified, the command will simply print a short explanation
 of EHP, with a link to the Crystal Math Labs supplies calc page.
 
-### LEVEL
+#### Options
 
-#### Syntax:
-```
-$(level|lvl) [-n] SKILL NAME
-```
-
-The `$level` command looks up a player on the Old School Runescape
-hiscores and prints their level, rank and experience in the given skill.
-
-Options:
 * `-n` - nick
 
   Search by using a nick rather than a RSN.
@@ -76,18 +59,46 @@ Options:
   See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
   for more details.
 
+### LEVEL
+
+#### Syntax
+```
+$(level|lvl) [-n] SKILL NAME
+```
+
+#### Description
+
+The `$level` command looks up a player on the Old School Runescape
+hiscores and prints their level, rank and experience in the given skill.
+
 `SKILL` represents one of the 24 skills in Old School Runescape, including
 total level. Shorthand forms for skills can be used (e.g. runecrafting ->
 rc).
 
 `NAME` is the in-game name of an Old School Runescape player.
 
+#### Options
+
+* `-n` - nick
+
+  Search by using a nick rather than a RSN.
+  When this is set, the argument `NAME` is interpreted as a Twitch username
+  and its corresponding RSN is used, if one has been set.
+
+  See [RSN Management](https://github.com/frolv/lynxbot/wiki/RSN-Management)
+  for more details.
+
 ### GE
 
-#### Syntax:
+#### Syntax
 ```
 $ge ITEM
 ```
+
+#### Description
+
+The `$ge` command looks up the specified item on the OSBuddy exchange and
+prints its current price.
 
 `ITEM` represents the name of a tradeable item in Old School Runescape. If
 the item name contains multiple words, either underscores or spaces can be
@@ -95,32 +106,40 @@ used as separators. For some of the more common items, shorthand names can be
 used (e.g. Saradomin godsword -> sgs). All possible items are specified
 within [itemids.json](/frolv/lynxbot/blob/master/json/itemids.json).
 
-The `$ge` command looks up the specified item on the OSBuddy exchange and
-prints its current price.
-
 ### CALC
 
-#### Syntax:
+#### Syntax
 ```
 $calc EXPRESSION
 ```
 
-`EXPRESSION` is a mathematical expression containing a combination of
-numbers, parentheses and the operators + - * /.
+#### Description
 
 The `$calc` command evaluates the given expression and prints the result.
 
+`EXPRESSION` is a mathematical expression containing a combination of
+numbers, parentheses and the operators + - * /.
+
 ### CML
 
-#### Syntax:
+#### Syntax
 ```
 $cml [-nu] [RSN]
 ```
 
+#### Description
+
 The `$cml` command is used to interact with players'
 [Crystal Math Labs](http://crystalmathlabs.com) trackers.
 
-There are two options that can be used:
+When used without any arguments, the `$cml` command links the the CML homepage.
+
+If `RSN` is given, the `$cml` command links to that player's CML page.
+
+If the `-u` option is set, the player's CML tracker is updated instead.
+
+#### Options
+
 * `-n` - nick
 
   Search by using a nick rather than a RSN.
@@ -138,62 +157,97 @@ There are two options that can be used:
   
   The argument `RSN` must be provided if the `-u` option is used.
 
-When used without any arguments, the `$cml` command links the the CML homepage.
-
-If `RSN` is given, the `$cml` command links to that player's CML page.
-
-If the `-u` option is set, the player's CML tracker is updated instead.
-
 ### 8BALL
 
-#### Syntax:
+#### Syntax
 ```
 $8ball QUESTION
 ```
 
-`QUESTION` is a sentence ending with a question mark (?).
+#### Description
 
-The `$8ball` command responds to the question with one of the typical Magic 8
+The `$8ball` command responds to a question with one of the typical Magic 8
 Ball responses.
+
+`QUESTION` is a sentence ending with a question mark (?).
 
 Additional responses can be provided in the file
 [extra8ballresponses.txt](/extra8ballresponses.txt), one per line.
 
 ### UPTIME
 
-#### Syntax:
+#### Syntax
 ```
 $uptime
 ```
-The `uptime` command posts how long the stream has been live.
+
+#### Description
+
+The `$uptime` command posts how long the stream has been live.
 
 ### ACTIVE
 
-#### Syntax:
+#### Syntax
 ```
 $active
 ```
+
+#### Description
 
 The `$active` command posts the most recent poll created by the `$strawpoll`
 command in the chat.
 
 ### COMMANDS
 
-#### Syntax:
+#### Syntax
 ```
 $commands
 ```
+
+#### Description
+
 The `$commands` command links to this page.
 
 ### ABOUT
 
-#### Syntax:
+#### Syntax
 ```
 $about
 ```
 
+#### Description
+
 The `$about` command posts the version of LynxBot being run and links to the
 main LynxBot repository.
+
+### HELP
+
+#### Syntax
+```
+$help CMD
+```
+
+#### Description
+
+The `$help` command posts a link to the documentation of a LynxBot command.
+
+`CMD` is the name of a bot command without the `$` (e.g. `ehp`, `sp`, etc.).
+
+### SUBMIT
+
+#### Syntax
+```
+$submit MESSAGE
+```
+
+#### Description
+
+The `$submit` command submits a message to the streamer.
+
+`MESSAGE` is the string of text that the user wishes to submit.
+
+The Twitch username of the user and the message are saved in a plaintext file
+on the bot owner's machine.
 
 ### WHEEL
 
@@ -209,15 +263,24 @@ These commands can only be used by chat moderators.
 
 ### STRAWPOLL
 
-#### Syntax:
+#### Syntax
 ```
 $(strawpoll|sp) [-bcm] QUESTION | OPTION 1 | OPTION 2 | ...
 ```
 
+#### Description
+
+The `$strawpoll` command creates a poll on [strawpoll](http://strawpoll.me)
+with the given question and options and posts a link to the poll in the chat.
+
+If no flags are specified, the poll defaults to a single choice per voter and
+no captcha.
+
 `QUESTION` and all `OPTION`s are separated by pipes `|`. At least two options
 must be provided.
 
-There are three different flags that can be set:
+#### Options:
+
 * `-b` - binary
 
   This creates a poll with 'yes' and 'no' as options.  If this flag is
@@ -232,12 +295,7 @@ There are three different flags that can be set:
 
   This flag allows voters to select multiple poll options.
 
-The `$strawpoll` command creates a poll on [strawpoll](http://strawpoll.me)
-with the given question and options and posts a link to the poll in the chat.
-If no flags are specified, the poll defaults to a single choice per voter and
-no captcha.
-
-Examples:
+#### Examples
 
 0. No flags
   ```
@@ -274,10 +332,12 @@ Examples:
 
 ### COUNT
 
-#### Syntax:
+#### Syntax
 ```
-$count (start|stop|display)
+$count start|stop|display
 ```
+
+#### Description
 
 The `$count` command is used to count chat messages. This is essentially a poll,
 but one in which viewers can define their own options.
