@@ -12,10 +12,12 @@ the `$addrec` and `$delrec` commands.
 
 ## ADDREC
 
-#### Syntax:
+#### Syntax
 ```
 $addrec [-c COOLDOWN] MESSAGE
 ```
+
+#### Description
 
 The `$addrec` command adds a new recurring message.
 
@@ -25,7 +27,13 @@ of five minutes and cannot exceed 60 minutes.
 
 If no cooldown is provided it defaults to five minutes.
 
-Examples:
+#### Options
+
+* `-c COOLDOWN` - cooldown
+
+  Set the cooldown of the recurring message to `COOLDOWN`.
+
+#### Examples
 
 0. Adding a recurring message with cooldown
   ```
@@ -37,10 +45,12 @@ Examples:
 
 ## LISTREC
 
-#### Syntax:
+#### Syntax
 ```
 $listrec
 ```
+
+#### Description
 
 The `$listrec` command lists all recurring messages currently stored.
 They are listed in the format `ID: MESSAGE`, where `ID` is a number serving
@@ -49,17 +59,19 @@ command.
 
 ## DELREC
 
-#### Syntax:
+#### Syntax
 ```
 $delrec ID
 ```
+
+#### Description
 
 The `$delrec` command deletes a recurring message.
 
 `ID` is the idenfitier for the message. This can be obtained by using
 `$listrec`.
 
-Examples:
+#### Examples
 
 0. Standard use
   ```
@@ -70,15 +82,17 @@ Examples:
 
 ## SETREC
 
-#### Syntax:
+#### Syntax
 ```
 $setrec on|off
 ```
 
+#### Description
+
 The `$setrec` command activates and deactivates the broadcasting of recurring
 messages.
 
-Examples:
+#### Examples
 
 0. Turn messages on
   ```
