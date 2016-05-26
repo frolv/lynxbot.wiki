@@ -19,8 +19,9 @@ in `CAPS`.  Optional arguments are surrounded by square brackets. Ellipses
   9. [About](#about)
   10. [Help](#help)
   11. [Submit](#submit)
-  12. [Wheel](#wheel)
-  13. [RSN](#rsn)
+  12. [Duck](#duck)
+  13. [Wheel](#wheel)
+  14. [RSN](#rsn)
 1. [Moderator Commands](#moderator-commands)
   0. [Strawpoll](#strawpoll)
   1. [Count](#count)
@@ -250,6 +251,19 @@ The `$submit` command submits a message to the streamer.
 
 The Twitch username of the user and the message are saved in a plaintext file
 on the bot owner's machine.
+
+### DUCK
+
+#### Syntax
+```
+$duck QUERY
+```
+
+#### Description
+
+The `$duck` command searches DuckDuckGo with a given search term.
+
+`QUERY` is the string to use in the search.
 
 ### WHEEL
 
