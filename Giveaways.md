@@ -1,3 +1,13 @@
+### NOTE
+
+**The LynxBot wiki is no longer maintained. Information found here may be
+out of date.**
+
+**See the** [LynxBot Manual](https://frolv.github.io/lynxbot/manual/index.html)
+**for the latest LynxBot documentation.**
+
+---
+
 LynxBot has basic support for text-based giveaways.
 
 ## Contents

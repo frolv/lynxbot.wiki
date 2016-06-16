@@ -1,3 +1,13 @@
+### NOTE
+
+**The LynxBot wiki is no longer maintained. Information found here may be
+out of date.**
+
+**See the** [LynxBot Manual](https://frolv.github.io/lynxbot/manual/index.html)
+**for the latest LynxBot documentation.**
+
+---
+
 LynxBot automatically moderates your channel and times out people who break
 certain rules. In order to make use of this feature, the account running
 LynxBot must be a moderator in the channel.

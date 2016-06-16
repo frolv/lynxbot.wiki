@@ -1,3 +1,13 @@
+### NOTE
+
+**The LynxBot wiki is no longer maintained. Information found here may be
+out of date.**
+
+**See the** [LynxBot Manual](https://frolv.github.io/lynxbot/manual/index.html)
+**for the latest LynxBot documentation.**
+
+---
+
 LynxBot can store Runescape usernames for peoples' Twitch accounts.
 
 The stored usernames can then be used in commands that require a RSN, such as

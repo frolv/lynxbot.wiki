@@ -1,3 +1,13 @@
+### NOTE
+
+**The LynxBot wiki is no longer maintained. Information found here may be
+out of date.**
+
+**See the** [LynxBot Manual](https://frolv.github.io/lynxbot/manual/index.html)
+**for the latest LynxBot documentation.**
+
+---
+
 The Selection Wheel is a feature of LynxBot which allows it to randomly select
 items from various categories.
 
